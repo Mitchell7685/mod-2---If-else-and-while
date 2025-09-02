@@ -1,7 +1,8 @@
 # Mitchell Kehler
 # gpa.py 
-
+#/Users/mitchellkehler/Documents/python/If else and while 
 # Accept student last name and check for break statement
+
 while True:
     last_name = input("Enter student's last name (or ZZZ to quit): ")
     
